@@ -1,0 +1,20 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+
+# Node.js dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Local environment configuration
+.env
+**/.env
+
+# Local database and uploaded/generated data
+backend/datamind.db
+backend/storage/
